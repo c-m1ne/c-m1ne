@@ -15,5 +15,5 @@
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| **Microsoft Data School 3차 프로젝트** | [한 줄 요약] · PR 17건 생성, 16건 병합 | Fabric, Databricks, Dataverse |
-| **[프로젝트명]** | [한 줄 요약] | React, TypeScript, C#, .NET |
+| [**Azure와 AI를 활용한&nbsp;데이터&nbsp;마이그레이션 웹사이트**](https://github.com/c-m1ne/Microsoft-DataSchool-3rd-Project) | Fabric과 AI로 데이터를 옮기는 웹사이트 | Fabric, LakeHouse, ADLS Gen2, .NET, App Service, React, Static Web App, Open AI, Azure Sql DB |
+| [**프로젝트명**](https://github.com/c-m1ne/저장소이름) | 한 줄 요약 | React, TypeScript, C#, .NET |
