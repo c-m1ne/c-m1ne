@@ -12,8 +12,8 @@
 
 <h2>안녕하세요, 개발자 최민입니다.</h2>
 
-Microsoft 데이터 플랫폼과 Azure를 중심으로 일합니다.
-Microsoft Fabric·Azure Databricks로 데이터 파이프라인을 만들고, C#/.NET 백엔드와 React 화면까지 직접 구현합니다.
+Microsoft 데이터 플랫폼과 Azure를 중심으로 업무합니다.
+Microsoft Fabric과 Azure Databricks로 데이터 파이프라인을 만들고, C#/.NET 백엔드와 React 화면까지 구현합니다.
 
 <p align="center"><img src="./divider.svg" width="100%"/></p>
 
@@ -40,7 +40,7 @@ Microsoft Fabric·Azure Databricks로 데이터 파이프라인을 만들고, C#
 
 ### 📜 Certifications
 
-- [취득한 자격증 이름] — Microsoft
+- [취득한 자격증 이름] — Microsoft DP-900
 - [취득한 자격증 이름]
 
 <p align="center"><img src="./divider.svg" width="100%"/></p>
