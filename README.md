@@ -15,7 +15,7 @@
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [**Microsoft Fabric과 AI를 활용한&nbsp;데이터&nbsp;마이그레이션 웹사이트**](https://github.com/c-m1ne/Microsoft-DataSchool-3rd-Project) | 데이터 마이그레이션 웹사이트 WITH Fabric,AI| Fabric, LakeHouse, ADLS Gen2, .NET, App Service, React, Static Web App, Open AI, Azure Sql DB |
-| [**Azure Databricks,Azure DataVerse를 활용한 수요예측 기반 재발주 모듈**](https://github.com/c-m1ne/Microsoft-DataSchool-2nd-Project.git) | 수요예측을 기반으로 한 MD의 재발주 의사결정을 돕는 모듈 WITH Databricks, Dataverse| React, TypeScript, C#, .NET |
+| [**Microsoft Fabric과 Azure를 활용한 데이터 마이그레이션 웹사이트**](https://github.com/c-m1ne/Microsoft-DataSchool-3rd-Project) | AI 컬럼 매핑 추천과 관리자 승인으로 회원사 파일을 표준 표로 정제해 대상 DB로 내보내는 웹사이트 WITH Fabric, Azure| React, TypeScript, ASP.NET Core, Fabric, Lakehouse, ADLS Gen2, Azure SQL, Static Web Apps, Entra ID |
+| [**Azure Databricks와 Dataverse를 활용한 수요예측 기반 재발주 협업 앱**](https://github.com/c-m1ne/Microsoft-DataSchool-2nd-Project.git) | 수요예측과 위험재고 판정으로 MD의 재발주 승인을 돕는 협업 앱 WITH Databricks, Dataverse| .NET MAUI, ASP.NET Core, Azure Databricks, Dataverse, Power Automate, Azure SQL, Power BI |
 | [**Azure를 활용한 실시간 데이터 기반 재고 예측 관리 서비스**](https://github.com/c-m1ne/Microsoft-DataSchool-1st-Project.git) | 실시간 데이터 기반 재고 예측 관리 서비스 WITH AZURE | React, TypeScript, C#, .NET |
 
